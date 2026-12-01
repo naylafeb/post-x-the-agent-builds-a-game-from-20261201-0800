@@ -1,0 +1,18 @@
+/* Star Rocket — tiny rocket, big asteroid field. No external assets. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: #05060f; height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+#wrap { position: relative; line-height: 0; }
+canvas {
+  display: block; width: min(100vw, 177.78vh); height: auto;
+  background: #05060f; border-radius: 6px;
+  box-shadow: 0 0 60px rgba(80, 120, 255, 0.25);
+}
+#hint {
+  position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+  color: #8b93b8; font-size: 13px; letter-spacing: 0.04em; line-height: 1.4;
+}
